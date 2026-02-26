@@ -17,5 +17,5 @@ I am a professional Accountant (since 2015) transitioning into Data Science. My 
 
 ## Portfolio Projects (Coming Soon)
 - FMCG Demand Forecasting
-- Disaster Relief Allocation Model
-- Macroeconomic Impact Analysis (MBG Program)
+- Disaster Relief Allocuation Model
+- Macroeconomic Impact nalysis (MBG Program)
